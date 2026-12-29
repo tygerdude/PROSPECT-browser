@@ -1,0 +1,6 @@
+dist/
+desktop/node_modules/
+desktop/dist/
+desktop/game/
+__pycache__/
+.DS_Store

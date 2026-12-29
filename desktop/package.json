@@ -1,0 +1,23 @@
+{
+  "name": "prospect",
+  "version": "0.1.0",
+  "description": "Prospect: a college basketball recruiting and coaching game",
+  "main": "main.js",
+  "author": "tygerdude",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win portable",
+    "dist:mac": "electron-builder --mac dmg",
+    "dist:linux": "electron-builder --linux AppImage"
+  },
+  "build": {
+    "appId": "com.tygerdude.prospect",
+    "productName": "Prospect",
+    "files": ["main.js", "preload.js", "game/**"],
+    "win": { "target": "portable", "artifactName": "Prospect-${version}-win.exe" },
+    "mac": { "category": "public.app-category.games", "artifactName": "Prospect-${version}-mac.${ext}" },
+    "linux": { "target": "AppImage", "artifactName": "Prospect-${version}-linux.${ext}" }
+  },
+  "devDependencies": { "electron": "^33.2.0", "electron-builder": "^25.1.8" }
+}
